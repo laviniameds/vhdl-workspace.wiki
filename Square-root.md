@@ -2,7 +2,7 @@
 
 ### Square Root
 
-#### Código
+#### [Código](https://github.com/laviniameds/vhdl-workspace/blob/master/square_root/square_root.vhdl)
 
 ```
 	-- output reg
@@ -38,7 +38,7 @@ BEGIN
 	r <= s_regr;
 ```
 
-#### Simulação
+#### [Simulação](https://github.com/laviniameds/vhdl-workspace/blob/master/square_root/square_root_tb.vhdl)
 ```
     PROCESS
 	BEGIN
@@ -104,7 +104,7 @@ BEGIN
 
 ### Reg 8
 
-#### Código
+#### [Código](https://github.com/laviniameds/vhdl-workspace/blob/master/square_root/reg8.vhdl)
 
 ```
 begin
@@ -119,7 +119,7 @@ begin
 
 ```
 
-#### Simulação
+#### [Simulação](https://github.com/laviniameds/vhdl-workspace/blob/master/square_root/reg8_tb.vhdl)
 ```
 PROCESS BEGIN
 
