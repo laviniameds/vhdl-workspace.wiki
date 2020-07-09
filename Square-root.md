@@ -99,7 +99,7 @@ BEGIN
 
     END PROCESS;
 ```
-![](https://github.com/laviniameds/vhdl-workspace/blob/master/square_root/visual/simulacoes_modelsim/square_root.png)
+![](https://github.com/laviniameds/vhdl-workspace/blob/master/square_root/visual/simulacoes_img/square_root.png)
 
 
 ### Reg 8
@@ -149,4 +149,4 @@ PROCESS BEGIN
 
 END PROCESS;    
 ```
-![](https://github.com/laviniameds/vhdl-workspace/raw/master/square_root/visual/simulacoes_modelsim/reg8.png)
+![](https://github.com/laviniameds/vhdl-workspace/raw/master/square_root/visual/simulacoes_img/reg8.png)
